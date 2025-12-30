@@ -1,0 +1,1 @@
+As of `ncarenv/25.10`, CISL's Consulting & Services Group will assume responsibilities for deploying and maintaining the `cesmdev` collection of modules on Derecho.

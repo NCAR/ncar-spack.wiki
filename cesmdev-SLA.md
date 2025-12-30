@@ -1,1 +1,3 @@
 As of `ncarenv/25.10`, CISL's Consulting & Services Group will assume responsibilities for deploying and maintaining the `cesmdev` collection of modules on Derecho.
+
+The `cesmdev` environment extension adds modules for CESM (and related) development tasks - primarily beta and debug versions of libraries. These modules either are not relevant to most users or are released at a rapid enough cadence such that they would likely cause confusion if exposed in the default module tree.
